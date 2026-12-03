@@ -1,0 +1,579 @@
+Publisher,sum,mean
+Nintendo,1786.56,2.5413371266002844
+Electronic Arts,1110.32,0.8218504811250925
+Activision,727.46,0.7461128205128206
+Sony Computer Entertainment,607.5,0.8894582723279648
+Ubisoft,474.72,0.5154397394136808
+Take-Two Interactive,399.54,0.967409200968523
+Thq,340.77,0.47660139860139855
+Konami Digital Entertainment,283.64,0.3409134615384615
+Sega,272.99,0.42721439749608764
+Namco Bandai Games,254.09,0.27262875536480685
+Microsoft Game Studios,245.79,1.3004761904761903
+Capcom,200.89,0.5272703412073491
+Atari,157.22,0.4331129476584022
+Warner Bros. Interactive Entertainment,153.89000000000001,0.6633189655172415
+Square Enix,145.18,0.6230901287553648
+Disney Interactive Studios,119.96000000000001,0.5502752293577982
+Eidos Interactive,98.98,0.4998989898989899
+Lucasarts,87.34,0.9704444444444444
+Bethesda Softworks,82.14,1.1569014084507043
+Midway Games,69.85,0.35277777777777775
+Acclaim Entertainment,64.14,0.34858695652173916
+Vivendi Games,58.21,0.3549390243902439
+Squaresoft,57.65,1.1086538461538462
+505 Games,55.91,0.29119791666666667
+Tecmo Koei,53.55,0.1584319526627219
+Codemasters,47.87,0.31493421052631576
+Virgin Interactive,43.87,0.7075806451612903
+Unknown,34.66,0.1707389162561576
+Enix Corporation,33.74,1.1246666666666667
+Deep Silver,25.67,0.21040983606557379
+Gt Interactive,25.23,0.5606666666666666
+D3Publisher,24.13,0.1311413043478261
+Sony Computer Entertainment Europe,23.89,1.5926666666666667
+Hudson Soft,23.01,0.2840740740740741
+Mtv Games,20.97,0.5114634146341464
+Universal Interactive,17.77,0.7726086956521739
+Banpresto,17.4,0.23835616438356164
+Rising Star Games,17.31,0.20127906976744184
+Infogrames,16.34,0.2635483870967742
+Majesco Entertainment,16.08,0.17478260869565215
+Hasbro Interactive,15.22,0.95125
+Nippon Ichi Software,14.28,0.13599999999999998
+989 Studios,13.32,0.9514285714285714
+Zoo Digital Publishing,12.87,0.12375
+Atlus,12.74,0.19014925373134328
+Level 5,12.17,0.4507407407407407
+Empire Interactive,11.29,0.2171153846153846
+Ascii Entertainment,10.89,0.5445
+3Do,10.120000000000001,0.28111111111111114
+Crave Entertainment,9.93,0.13985915492957746
+Redoctane,8.68,2.17
+Tdk Mediactive,8.31,0.23083333333333333
+Mindscape,7.74,0.241875
+Global Star,7.65,0.19615384615384615
+Focus Home Interactive,7.51,0.12948275862068964
+Fox Interactive,7.39,0.92375
+Psygnosis,7.27,0.2271875
+Activision Value,6.96,0.24
+Ignition Entertainment,6.82,0.11180327868852459
+Interplay,6.66,0.222
+Southpeak Games,6.35,0.17162162162162162
+Spike,6.15,0.16621621621621624
+Red Orb,5.24,2.62
+Parker Bros.,4.970000000000001,0.7100000000000001
+Tomy Corporation,4.97,0.2761111111111111
+Bam! Entertainment,4.95,0.14142857142857143
+Zoo Games,4.82,0.14606060606060606
+Imagic,4.82,1.205
+Arena Entertainment,4.72,2.36
+Koch Media,4.71,0.27705882352941175
+City Interactive,4.61,0.24263157894736845
+Ubisoft Annecy,4.46,0.31857142857142856
+Nordic Games,4.44,0.12685714285714286
+Destineer,4.36,0.0968888888888889
+Play It,4.3100000000000005,0.3078571428571429
+Pqube,4.27,0.10948717948717948
+Marvelous Interactive,4.17,0.07446428571428572
+Palcom,4.17,4.17
+Chunsoft,4.07,0.22611111111111112
+Idea Factory,4.0200000000000005,0.03116279069767442
+Game Factory,3.79,0.1184375
+Kadokawa Shoten,3.77,0.0754
+Gotham Games,3.72,0.5314285714285715
+Natsume,3.69,0.21705882352941175
+Gsp,3.69,0.230625
+Square,3.64,0.6066666666666667
+Ocean,3.61,0.25785714285714284
+Dtp Entertainment,3.59,0.07977777777777778
+Sony Online Entertainment,3.5300000000000002,0.44125000000000003
+Sci,3.52,0.20705882352941177
+Mattel Interactive,3.5100000000000002,0.29250000000000004
+Oxygen Interactive,3.46,0.15727272727272726
+Takara,3.45,0.215625
+Maxis,3.39,1.1300000000000001
+Titus,3.32,0.17473684210526316
+Black Bean Games,3.29,0.09676470588235295
+Valve Software,3.23,1.0766666666666667
+Gungho,3.15,0.2423076923076923
+Coleco,3.06,0.612
+Avanquest,3.0,0.11538461538461539
+Human Entertainment,3.0,0.23076923076923078
+Scholastic Inc.,2.91,0.29100000000000004
+Mojang,2.89,0.5780000000000001
+Taito,2.84,0.14947368421052631
+Jvc,2.8,0.35
+Ghostlight,2.79,0.186
+Sammy Corporation,2.73,0.24818181818181817
+Midas Interactive Entertainment,2.72,0.11333333333333334
+Telltale Games,2.72,0.10880000000000001
+Takara Tomy,2.7,0.07297297297297298
+Imagineer,2.65,0.165625
+Alchemist,2.63,0.06116279069767441
+Snk,2.5900000000000003,0.11772727272727274
+Ncsoft,2.59,0.43166666666666664
+Rondomedia,2.58,0.1842857142857143
+Compile,2.46,0.41
+Kalypso Media,2.45,0.08448275862068966
+Marvelous Entertainment,2.33,0.19416666666666668
+Red Storm Entertainment,2.32,0.7733333333333333
+Uep Systems,2.25,2.25
+Mastiff,2.23,0.139375
+Enterbrain,2.23,0.14866666666666667
+Kemco,2.22,0.10571428571428572
+Video System,2.18,0.545
+Little Orbit,2.04,0.07846153846153846
+Microprose,2.02,0.33666666666666667
+Asc Games,2.02,0.6733333333333333
+Rtl,2.0,0.25
+Success,1.96,0.1031578947368421
+20Th Century Fox Video Games,1.9400000000000002,0.388
+Agetec,1.9400000000000002,0.24250000000000002
+Jaleco,1.94,0.08434782608695653
+Nobilis,1.94,0.14923076923076922
+Zushi Games,1.89,0.105
+Metro 3D,1.84,0.15333333333333335
+Rocket Company,1.82,0.10705882352941176
+System 3 Arcade Software,1.8,0.1285714285714286
+Valve,1.74,1.74
+Mastertronic,1.73,0.13307692307692306
+Crystal Dynamics,1.71,0.34199999999999997
+Avanquest Software,1.69,0.18777777777777777
+Hudson Entertainment,1.69,0.15363636363636363
+Accolade,1.6800000000000002,0.56
+Xplosiv,1.6400000000000001,0.164
+5Pb,1.6300000000000001,0.026721311475409838
+From Software,1.6300000000000001,0.10866666666666668
+Hello Games,1.6,1.6
+Touchstone,1.58,0.395
+Popcap Games,1.57,0.10466666666666667
+Storm City Games,1.56,0.08210526315789474
+Lego Media,1.56,0.22285714285714286
+Westwood Studios,1.55,1.55
+Laguna,1.55,0.3875
+Jowood Productions,1.49,0.06772727272727273
+Arc System Works,1.48,0.05692307692307692
+Knowledge Adventure,1.47,0.3675
+Xs Games,1.46,0.12166666666666666
+Genki,1.46,0.1825
+Tigervision,1.42,0.47333333333333333
+Rage Software,1.42,0.20285714285714285
+Pinnacle,1.42,0.284
+Slightly Mad Studios,1.3800000000000001,0.46
+Gamemill Entertainment,1.3800000000000001,0.17250000000000001
+Compile Heart,1.37,0.0685
+Newkidco,1.33,0.14777777777777779
+Furyu,1.32,0.04888888888888889
+Milestone S.R.L.,1.28,0.08
+Aqua Plus,1.25,0.05434782608695652
+Brash Entertainment,1.23,0.123
+Russel,1.2100000000000002,0.2016666666666667
+Falcom Corporation,1.21,0.075625
+Black Label Games,1.2,1.2
+Playlogic Game Factory,1.2,0.08571428571428572
+Gathering Of Developers,1.19,0.1322222222222222
+Sony Computer Entertainment America,1.1800000000000002,0.39333333333333337
+Aruze Corp,1.1800000000000002,0.39333333333333337
+Bmg Interactive Entertainment,1.18,0.16857142857142857
+Trion Worlds,1.15,0.2875
+Jester Interactive,1.15,0.3833333333333333
+Gust,1.1,0.08461538461538462
+Gremlin Interactive Ltd,1.1,0.12222222222222223
+O-Games,1.08,0.06352941176470589
+Mentor Interactive,1.07,0.21400000000000002
+Acquire,1.07,0.08230769230769232
+Epoch,1.05,0.15
+Telegames,1.03,0.12875
+Big Ben Interactive,1.0,0.14285714285714285
+Ufo Interactive,0.9600000000000001,0.060000000000000005
+Ie Institute,0.9600000000000001,0.192
+Snk Playmore,0.9600000000000001,0.05333333333333334
+Broccoli,0.96,0.04363636363636363
+Nippon Columbia,0.9500000000000001,0.13571428571428573
+Dreamcatcher Interactive,0.9500000000000001,0.05588235294117647
+Sunsoft,0.9500000000000001,0.095
+Jorudan,0.95,0.31666666666666665
+Screenlife,0.9199999999999999,0.15333333333333332
+Funbox Media,0.91,0.15166666666666667
+Cto Spa,0.9,0.45
+Xseed Games,0.9,0.225
+Victor Interactive,0.89,0.09888888888888889
+"Destination Software, Inc",0.88,0.07333333333333333
+Quelle,0.87,0.87
+Talonsoft,0.87,0.87
+"Mixi, Inc",0.86,0.86
+Mud Duck Productions,0.85,0.2833333333333333
+Ackkstudios,0.8400000000000001,0.084
+Conspiracy Entertainment,0.8400000000000001,0.060000000000000005
+Bigben Interactive,0.84,0.06461538461538462
+Novalogic,0.8200000000000001,0.2733333333333334
+Mystique,0.82,0.82
+Harmonix Music Systems,0.8,0.4
+Square Ea,0.8,0.8
+Nec Interchannel,0.78,0.0975
+Nihon Falcom Corporation,0.77,0.11
+Men-A-Vision,0.77,0.77
+Paradox Interactive,0.76,0.03304347826086956
+Pioneer Ldc,0.74,0.185
+Gamebridge,0.73,0.365
+Artdink,0.73,0.0811111111111111
+Starfish,0.72,0.072
+Home Entertainment Suppliers,0.7100000000000001,0.14200000000000002
+Data Age,0.71,0.355
+Quest,0.71,0.71
+Illusion Softworks,0.7,0.7
+Sting,0.65,0.07222222222222223
+Media Rings,0.65,0.21666666666666667
+Wanadoo,0.65,0.13
+Astragon,0.64,0.10666666666666667
+Elf,0.64,0.32
+Foreign Media Games,0.63,0.07
+Universal Gamex,0.63,0.63
+Seta Corporation,0.63,0.105
+Wizard Video Games,0.62,0.62
+Aspyr,0.62,0.0775
+Tdk Core,0.62,0.124
+Prototype,0.61,0.02259259259259259
+Idea Factory International,0.61,0.10166666666666667
+Nordcurrent,0.5900000000000001,0.11800000000000002
+Asylum Entertainment,0.59,0.09833333333333333
+Esp,0.59,0.118
+Mumbo Jumbo,0.5800000000000001,0.09666666666666668
+Kadokawa Games,0.58,0.03866666666666666
+Cpg Products,0.54,0.54
+Aq Interactive,0.53,0.10600000000000001
+Bps,0.52,0.26
+The Adventure Company,0.51,0.10200000000000001
+Answer Software,0.5,0.5
+Hect,0.5,0.16666666666666666
+Rebellion,0.49,0.245
+Popcorn Arcade,0.49,0.049
+Swing! Entertainment,0.48000000000000004,0.08
+Avalon Interactive,0.48000000000000004,0.08
+Activision Blizzard,0.48,0.48
+Pack In Soft,0.48,0.48
+Ultravision,0.47,0.47
+Irem Software Engineering,0.46,0.03833333333333334
+Valcon Games,0.45,0.05625
+Playv,0.44,0.11
+Shogakukan,0.44,0.088
+Aksys Games,0.44,0.055
+Angel Studios,0.43999999999999995,0.14666666666666664
+Nec,0.43000000000000005,0.14333333333333334
+Tetris Online,0.43,0.43
+Electronic Arts Victor,0.42,0.21
+Tyo,0.42,0.42
+Jack Of All Games,0.42,0.13999999999999999
+Bitcomposer Games,0.41000000000000003,0.082
+Magical Company,0.41,0.41
+P2 Games,0.4,0.13333333333333333
+Mto,0.4,0.05
+Microids,0.4,0.04
+Ncs,0.4,0.13333333333333333
+Valusoft,0.39,0.0975
+Blast! Entertainment Ltd,0.38,0.06333333333333334
+989 Sports,0.38,0.38
+Graffiti,0.38,0.06333333333333334
+Hip Interactive,0.36000000000000004,0.07200000000000001
+New,0.36,0.36
+Performance Designed Products,0.36,0.18
+Dsi Games,0.35000000000000003,0.05833333333333334
+Magix,0.35,0.175
+Time Warner Interactive,0.35,0.06999999999999999
+Itt Family Games,0.34,0.34
+Reef Entertainment,0.33999999999999997,0.048571428571428564
+Starpath Corp.,0.33,0.33
+U.S. Gold,0.33,0.0825
+Benesse,0.33,0.055
+Cave,0.33,0.033
+Yacht Club Games,0.32,0.10666666666666667
+Indie Games,0.32,0.10666666666666667
+Evolved Games,0.32,0.04
+Cokem Interactive,0.31,0.31
+Hackberry,0.31,0.04428571428571428
+Cbs Electronics,0.31,0.31
+Agatsuma Entertainment,0.31,0.10333333333333333
+Neko Entertainment,0.31,0.04428571428571428
+Rebellion Developments,0.30000000000000004,0.15000000000000002
+Hamster Corporation,0.30000000000000004,0.15000000000000002
+Mad Catz,0.30000000000000004,0.10000000000000002
+Game Life,0.30000000000000004,0.15000000000000002
+Media Factory,0.29000000000000004,0.14500000000000002
+Data Design Interactive,0.29000000000000004,0.09666666666666668
+Core Design Ltd.,0.29000000000000004,0.14500000000000002
+Wargaming.Net,0.29,0.29
+Nichibutsu,0.28,0.28
+Playmates,0.28,0.28
+Excalibur Publishing,0.28,0.07
+Daedalic,0.27999999999999997,0.09333333333333332
+Tru Blu Entertainment,0.27999999999999997,0.034999999999999996
+Liquid Games,0.27,0.135
+Vic Tokai,0.27,0.135
+Syscom,0.27,0.135
+Telstar,0.27,0.09000000000000001
+Ascii Media Works,0.27,0.030000000000000002
+Cyberfront,0.27,0.019285714285714288
+Culture Brain,0.27,0.0675
+Pacific Century Cyber Works,0.26,0.26
+Vir2L Studios,0.26,0.08666666666666667
+Nippon Telenet,0.26,0.13
+Axela,0.25,0.25
+Asgard,0.25,0.03125
+Paon,0.25,0.041666666666666664
+Yeti,0.24,0.021818181818181816
+Xing Entertainment,0.24,0.24
+Essential Games,0.23,0.07666666666666667
+Detn8 Games,0.23,0.23
+American Softworks,0.23,0.23
+Asmik Ace Entertainment,0.23,0.07666666666666667
+Daito,0.22999999999999998,0.057499999999999996
+O3 Entertainment,0.22,0.07333333333333333
+Ccp,0.22,0.22
+Vatical Entertainment,0.22,0.11
+Quinrose,0.22,0.015714285714285715
+System 3,0.22,0.07333333333333333
+Bomb,0.22,0.22
+Tommo,0.21000000000000002,0.042
+Slitherine Software,0.21000000000000002,0.052500000000000005
+Mercury Games,0.21,0.0525
+On Demand,0.21,0.21
+Sears,0.21,0.21
+Alternative Software,0.2,0.03333333333333333
+Merscom Llc,0.2,0.2
+Gamecock,0.2,0.05
+Funcom,0.2,0.1
+Funsta,0.2,0.05
+Cdv Software Entertainment,0.2,0.03333333333333333
+Micro Cabin,0.2,0.06666666666666667
+Phenomedia,0.19,0.0475
+Ssi,0.19,0.19
+Happinet,0.18000000000000002,0.036000000000000004
+Media Works,0.18,0.036
+Dhm Interactive,0.18,0.06
+Sunrise Interactive,0.17,0.0425
+Tivola,0.17,0.05666666666666667
+Adeline Software,0.17,0.17
+Asmik Corp,0.17,0.085
+Panther Software,0.17,0.17
+Xicat Interactive,0.16999999999999998,0.056666666666666664
+Aques,0.16,0.16
+White Park Bay Software,0.16,0.16
+Gainax Network Systems,0.16,0.08
+Ea Games,0.15,0.15
+Data East,0.15,0.075
+Global A Entertainment,0.15,0.0375
+Comfort,0.15,0.024999999999999998
+Sony Music Entertainment,0.14,0.14
+Daedalic Entertainment,0.14,0.04666666666666667
+Imadio,0.14,0.14
+Game Arts,0.14,0.14
+Hmh Interactive,0.14,0.07
+Tripwire Interactive,0.14,0.14
+General Entertainment,0.14,0.14
+Kaga Create,0.14,0.023333333333333334
+Scs Software,0.13,0.13
+Myelin Media,0.13,0.043333333333333335
+Moss,0.13,0.065
+Dreamworks Interactive,0.13,0.13
+Havas Interactive,0.13,0.13
+Respondesign,0.13,0.065
+Topware Interactive,0.12,0.03
+Funsoft,0.12,0.12
+Flight-Plan,0.12,0.06
+Lsp Games,0.12,0.03
+Insomniac Games,0.12,0.04
+Sps,0.12,0.12
+Bohemia Interactive,0.12,0.12
+Nda Productions,0.12,0.12
+T&E Soft,0.12,0.12
+Pack-In-Video,0.11,0.055
+Ascaron Entertainment Gmbh,0.11,0.03666666666666667
+Poptop Software,0.11,0.11
+Tradewest,0.11,0.03666666666666667
+Dramatic Create,0.11,0.022
+Toho,0.11,0.11
+10Tacle Studios,0.11,0.03666666666666667
+Gameloft,0.11,0.11
+Simon & Schuster Interactive,0.11,0.11
+1C Company,0.1,0.03333333333333333
+Image Epoch,0.1,0.1
+Type-Moon,0.1,0.1
+Inxile Entertainment,0.1,0.1
+Interplay Productions,0.1,0.1
+Interchannel,0.1,0.025
+Enjoy Gaming Ltd.,0.1,0.1
+Gametek,0.1,0.1
+Pm Studios,0.1,0.1
+Tgl,0.09999999999999999,0.024999999999999998
+Creative Core,0.09999999999999999,0.03333333333333333
+Athena,0.09000000000000001,0.045000000000000005
+Edia,0.09000000000000001,0.045000000000000005
+Culture Publishers,0.09,0.09
+Griffin International,0.09,0.09
+Hearty Robin,0.09,0.09
+Groove Games,0.09,0.045
+Phantom Efx,0.09,0.09
+Origin Systems,0.09,0.09
+Nippon Amuse,0.09,0.09
+Arika,0.09,0.03
+Glams,0.08,0.08
+Seventh Chord,0.08,0.08
+Kid,0.08,0.02
+Iceberg Interactive,0.08,0.02666666666666667
+Mc2 Entertainment,0.08,0.02666666666666667
+Cloud Imperium Games Corporation,0.08,0.04
+Flashpoint Games,0.08,0.04
+Abylight,0.08,0.08
+Milestone,0.08,0.08
+Mitsui,0.08,0.08
+Yuke'S,0.08,0.02666666666666667
+7G//Ames,0.08,0.02
+Crimson Cow,0.08,0.04
+Warp,0.07,0.07
+Altron,0.07,0.07
+Encore,0.07,0.0175
+Evolution Games,0.07,0.07
+Coconuts Japan,0.07,0.035
+Aria,0.07,0.07
+Elite,0.07,0.07
+Misawa,0.07,0.035
+Princess Soft,0.07,0.023333333333333334
+Locus,0.07,0.07
+Licensed 4U,0.07,0.023333333333333334
+Revolution Software,0.06999999999999999,0.034999999999999996
+Office Create,0.06,0.03
+Hal Laboratory,0.06,0.06
+Grand Prix Games,0.06,0.06
+Imax,0.06,0.06
+Iwin,0.06,0.06
+Zenrin,0.06,0.03
+Yumedia,0.06,0.06
+Fortyfive,0.06,0.06
+Ecole,0.06,0.06
+Virtual Play Games,0.06,0.03
+Digicube,0.06,0.06
+Experience Inc.,0.06,0.02
+Sonnet,0.06,0.03
+Technosoft,0.05,0.05
+Easy Interactive,0.05,0.025
+Alawar Entertainment,0.05,0.025
+Wayforward Technologies,0.05,0.05
+Vap,0.05,0.05
+The Learning Company,0.05,0.05
+Focus Multimedia,0.05,0.016666666666666666
+Team17 Software,0.05,0.05
+Ertain,0.05,0.05
+Dusenberry Martin Racing,0.05,0.025
+Mamba Games,0.05,0.025
+Marvel Entertainment,0.05,0.05
+Mediaquest,0.05,0.05
+Lexicon Entertainment,0.05,0.025
+Max Five,0.05,0.05
+System Soft,0.05,0.0125
+Sweets,0.05,0.025
+Gn Software,0.05,0.016666666666666666
+Pow,0.05,0.05
+Monte Christo Multimedia,0.05,0.05
+Phantagram,0.05,0.05
+Pony Canyon,0.05,0.05
+Minato Station,0.05,0.016666666666666666
+Navarre Corp,0.05,0.05
+Milestone S.R.L,0.05,0.025
+Big Fish Games,0.05,0.025
+Alvion,0.04,0.02
+Devolver Digital,0.04,0.02
+G.Rev,0.04,0.02
+Mlb.Com,0.04,0.04
+2D Boy,0.04,0.04
+Yamasa Entertainment,0.04,0.02
+Playmore,0.04,0.04
+49Games,0.04,0.04
+Ivolgamus,0.04,0.04
+Legacy Interactive,0.04,0.04
+Gakken,0.04,0.02
+Summitsoft,0.04,0.04
+Imageepoch Inc.,0.04,0.02
+Riverhillsoft,0.04,0.04
+Societa,0.04,0.04
+Kool Kizz,0.04,0.04
+Netrevo,0.03,0.015
+Number None,0.03,0.03
+Paon Corporation,0.03,0.03
+Aerosoft,0.03,0.015
+Blue Byte,0.03,0.015
+Bushiroad,0.03,0.03
+Ask,0.03,0.03
+Berkeley,0.03,0.03
+Furyu Corporation,0.03,0.03
+Datam Polystar,0.03,0.015
+Extreme Entertainment Group,0.03,0.03
+Tryfirst,0.03,0.03
+Fields,0.03,0.03
+Fuji,0.03,0.03
+Dorart,0.03,0.015
+Nexon,0.03,0.03
+Views,0.03,0.015
+Hunex,0.03,0.015
+Kokopeli Digital Studios,0.03,0.03
+Kss,0.03,0.03
+Kamui,0.03,0.03
+Just Flight,0.03,0.03
+Maximum Family Games,0.03,0.03
+Kids Station,0.03,0.03
+Kando Games,0.03,0.03
+Her Interactive,0.03,0.03
+Strategy First,0.03,0.03
+Sunflowers,0.03,0.03
+Headup Games,0.03,0.03
+Id Software,0.03,0.03
+Intergrow,0.03,0.03
+Cygames,0.03,0.03
+Lighthouse Interactive,0.02,0.02
+Warashi,0.02,0.02
+Visco,0.02,0.02
+Codemasters Online,0.02,0.02
+Technos Japan Corporation,0.02,0.02
+Graphsim Entertainment,0.02,0.02
+Giza10,0.02,0.02
+Goa,0.02,0.02
+Quintet,0.02,0.02
+Phoenix Games,0.02,0.02
+Plenty,0.02,0.02
+Nitroplus,0.02,0.01
+Mirai Shounen,0.02,0.02
+Mycom,0.02,0.02
+Red Entertainment,0.02,0.02
+Saurus,0.02,0.02
+Giga,0.02,0.02
+Gaga,0.02,0.02
+Fonfun,0.02,0.02
+Marvelous Games,0.02,0.02
+King Records,0.02,0.02
+Revolution (Japan),0.02,0.02
+Sold Out,0.02,0.02
+Introversion Software,0.02,0.02
+Imageworks,0.02,0.02
+Karin Entertainment,0.02,0.02
+Masque Publishing,0.02,0.02
+Piacci,0.01,0.01
+New World Computing,0.01,0.01
+Otomate,0.01,0.01
+Ongakukan,0.01,0.01
+Paradox Development,0.01,0.01
+Rain Games,0.01,0.01
+Naxat Soft,0.01,0.01
+Michaelsoft,0.01,0.01
+Inti Creates,0.01,0.01
+Media Entertainment,0.01,0.01
+"Interworks Unlimited, Inc.",0.01,0.01
+Interchannel-Holon,0.01,0.01
+Stainless Games,0.01,0.01
+Epic Games,0.01,0.01
+Genterprise,0.01,0.01
+Takuyo,0.01,0.01
+Eon Digital Entertainment,0.01,0.01
+Uig Entertainment,0.01,0.01
+Boost On,0.01,0.01
+Commseed,0.01,0.01
+Ascaron Entertainment,0.01,0.01
